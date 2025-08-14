@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Compose And Firebase</string>
+<!--    <string name="facebook_app_id">e8ab1dc5fde33d0ddeda7ec318783011</string>-->
+    <string name="facebook_app_id">180464698053032</string>
+    <string name="fb_login_protocol_scheme">e8ab1dc5fde33d0ddeda7ec318783011</string>
+    <string name="facebook_client_token">e8ab1dc5fde33d0ddeda7ec318783011</string>
+
+</resources>
